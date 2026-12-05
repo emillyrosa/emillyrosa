@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="480" height="270" alt="ezgif com-optimize" src="https://github.com/user-attachments/assets/c4371473-4b09-4a1e-adbc-eefff8048a0b" />
+  <img width="350" height="197" alt="Art Design Space GIF" src="https://github.com/user-attachments/assets/e67307b2-2bc7-4f8f-9264-5955dc3de077" />
 </div>
 
 <br>
