@@ -1,11 +1,4 @@
-
-##
-
-<div align="center">
-  <img height="170em" align="right" alt="Emy-Saturn" src="https://cdn.discordapp.com/attachments/422583220790493185/888522458913701918/MeuGif.gif">
-</div align="center">
- 
-##
+ ##
 
 <div>
   <a href="https://github.com/emillyrosa">
